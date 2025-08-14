@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do-List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>To-Do-List</h1>
+        <form id="form">
+            <label>
+                Nome da Tarefa: <br>
+                <input type="text" name="nomeTarefa" id="nomeTarefa" required>
+            </label>
+            <br><br>
+            <label>
+                Descrição: <br>
+                <input type="text" name="descricaoTarefa" id="descricaoTarefa" required>
+            </label>
+            <br><br>
+            <label>
+                Id Tarefa: <br>
+                <input type="number" name="inputIndice" id="inputIndice">
+            </label>
+            <br><br>
+        </form>
+        <button id="criarTarefaBtn">Adicionar Tarefa</button>
+        <button id="listarTodasTarefasBtn">Listar todas as Tarefas</button>
+        <button id="listarTarefaBtn">Listar Tarefa</button>
+        <button id="atualizarTarefaBtn">Atualizar Tarefa</button>
+        <button id="excluirTarefa">Excluir Tarefa</button>
+
+        <div id="tarefas">
+            <div id="listaDasTarefas"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
